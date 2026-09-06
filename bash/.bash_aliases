@@ -1,5 +1,6 @@
 # navigation
 alias n=nvim
+alias g=git
 alias c="cd ~/.config"
 alias cn="cd ~/.config/nvim/lua/plugins"
 alias d="cd ~/dotfiles"
