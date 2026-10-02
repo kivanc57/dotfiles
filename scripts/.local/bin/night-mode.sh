@@ -1,3 +1,6 @@
+#!/bin/bash
+set -euo pipefail
+
 if pgrep -x "hyprsunset" > /dev/null; then
     killall -9 hyprsunset
     notify-send "Night Light" "Off" -u "low"

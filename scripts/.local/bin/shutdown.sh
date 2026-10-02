@@ -1,10 +1,11 @@
 #!/bin/bash
+set -euo pipefail
 
 choice=$(printf "shutdown\nreboot" | wofi --dmenu -p "shutdown or reboot?")
 
 if [ "$choice" = "shutdown" ]; then
-    shutdown -h now
+    systemctl poweroff
 elif [ "$choice" = "reboot" ]; then
-    reboot
+    systemctl reboot
 fi
 

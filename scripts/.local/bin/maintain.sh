@@ -1,6 +1,7 @@
 #!/bin/bash
-echo "=== Maintenance Started ==="
+set -euo pipefail
 
+echo "=== Maintenance Started ==="
 # Clean old package cache
 paccache -rk1
 
